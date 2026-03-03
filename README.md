@@ -29,6 +29,4 @@ Up until SS7 a TON of game data was stored as `.csv` files in: `UE_game/Content/
 
 Unfortunately as of SS8 they no longer distribute `.csv` files and only include a binary serialized `.bin` of the original data.
 
-It appears that they are using Google's protobuf to serialize the data, but they do not distribute the original `.proto` definitions. Without those, it's gonna be near impossible to extract the data going forward.
-
 If you look at [SS7.tar.bz2](SS7.tar.bz2) you'll see both the `.csv` and corresponding `.bin` files. However in [SS8.tar.bz2](SS8.tar.bz2) only the `.bin` files are included. While you could reverse engineer the field types and field names from the SS7 data, any new data files in SS8 or coming in the future would have to be reverse engineered by hand.
